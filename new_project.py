@@ -1,0 +1,2 @@
+a="vikas"
+print(a)

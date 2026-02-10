@@ -1,0 +1,5 @@
+fruits = ["apple", "banana", "cherry"]
+fruits.append("orange")
+print(fruits) # ['apple', 'banana', 'cherry', 'orange']
+fruits.sort()
+print(fruits) # ['apple', 'banana', 'cherry', 'orange']
